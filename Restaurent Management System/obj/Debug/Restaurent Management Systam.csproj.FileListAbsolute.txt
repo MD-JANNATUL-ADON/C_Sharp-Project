@@ -1,0 +1,24 @@
+D:\Console Codes\Restaurent Management Systam\bin\Debug\Restaurent Management Systam.exe
+D:\Console Codes\Restaurent Management Systam\bin\Debug\Restaurent Management Systam.exe.config
+D:\Console Codes\Restaurent Management Systam\obj\Debug\Restaurent Management Systam.csproj.AssemblyReference.cache
+D:\Console Codes\Restaurent Management Systam\obj\Debug\Restaurent_Management_Systam.FormAdminDashboard.resources
+D:\Console Codes\Restaurent Management Systam\obj\Debug\Restaurent_Management_Systam.FormAdminMenu.resources
+D:\Console Codes\Restaurent Management Systam\obj\Debug\Restaurent_Management_Systam.FormAdminOrders.resources
+D:\Console Codes\Restaurent Management Systam\obj\Debug\Restaurent_Management_Systam.FormLogin.resources
+D:\Console Codes\Restaurent Management Systam\obj\Debug\Restaurent_Management_Systam.FormAdminHome.resources
+D:\Console Codes\Restaurent Management Systam\obj\Debug\Restaurent_Management_Systam.FormAdminEmployess.resources
+D:\Console Codes\Restaurent Management Systam\obj\Debug\Restaurent_Management_Systam.FormManagerDashboard.resources
+D:\Console Codes\Restaurent Management Systam\obj\Debug\Restaurent_Management_Systam.FormManagerHome.resources
+D:\Console Codes\Restaurent Management Systam\obj\Debug\Restaurent_Management_Systam.FormManagerMenu.resources
+D:\Console Codes\Restaurent Management Systam\obj\Debug\Restaurent_Management_Systam.FormManagerOrders.resources
+D:\Console Codes\Restaurent Management Systam\obj\Debug\Restaurent_Management_Systam.Properties.Resources.resources
+D:\Console Codes\Restaurent Management Systam\obj\Debug\Restaurent_Management_Systam.FormStart.resources
+D:\Console Codes\Restaurent Management Systam\obj\Debug\Restaurent Management Systam.csproj.GenerateResource.cache
+D:\Console Codes\Restaurent Management Systam\obj\Debug\Restaurent Management Systam.csproj.CoreCompileInputs.cache
+D:\Console Codes\Restaurent Management Systam\obj\Debug\Restaurent Management Systam.exe
+D:\Console Codes\Restaurent Management Systam\obj\Debug\Restaurent Management Systam.pdb
+D:\Console Codes\Restaurent Management Systam\bin\Debug\Restaurent Management Systam.pdb
+D:\Console Codes\Restaurent Management Systam\obj\Debug\Restaurent_Management_Systam.FormManagerReservation.resources
+D:\Console Codes\Restaurent Management Systam\obj\Debug\Restaurent_Management_Systam.FormAdminManager.resources
+D:\Console Codes\Restaurent Management Systam\obj\Debug\Restaurent_Management_Systam.FormAdminVIPCustomer.resources
+D:\Console Codes\Restaurent Management Systam\obj\Debug\Restaurent_Management_Systam.FormManagerVIPCustomer.resources
